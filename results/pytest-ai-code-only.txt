@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab14-ai-qa/venv/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 11 items
+
+tests_ai_code_only/test_validators_code_only.py::test_email_with_at_is_valid PASSED [  9%]
+tests_ai_code_only/test_validators_code_only.py::test_email_without_at_is_invalid PASSED [ 18%]
+tests_ai_code_only/test_validators_code_only.py::test_test_com_is_rejected PASSED [ 27%]
+tests_ai_code_only/test_validators_code_only.py::test_uppercase_test_com_is_accepted PASSED [ 36%]
+tests_ai_code_only/test_validators_code_only.py::test_multiple_at_signs_accepted PASSED [ 45%]
+tests_ai_code_only/test_validators_code_only.py::test_domain_without_dot_accepted PASSED [ 54%]
+tests_ai_code_only/test_validators_code_only.py::test_empty_local_part_accepted PASSED [ 63%]
+tests_ai_code_only/test_validators_code_only.py::test_short_password_weak PASSED [ 72%]
+tests_ai_code_only/test_validators_code_only.py::test_letters_and_digits_strong PASSED [ 81%]
+tests_ai_code_only/test_validators_code_only.py::test_letters_only_medium PASSED [ 90%]
+tests_ai_code_only/test_validators_code_only.py::test_digits_only_medium PASSED [100%]
+
+============================== 11 passed in 0.02s ==============================
