@@ -1,0 +1,10 @@
+name,email,age,country,role
+Болдын Тэмүүлэн,temuulen.b@example.com,24,Mongolia,developer
+Сүхийн Ану,anu.s@example.com,200,Mongolia,tester
+Дорждын Мөнх,munkh.d@example,31,Mongolia,admin
+Ганбатын Сараа,saraa.g@example.com,,Mongolia,developer
+Батын Номин,temuulen.b@example.com,28,Mongolia,manager
+Энхийн Цэцэг,tsetseg.e@example.com,-5,Japan,tester
+,anonymous@example.com,40,Mongolia,viewer
+Оргилын Билгүүн,bilguun.o@@example.com,35,Korea,developer
+Нармандахын Хулан,khulan.n@example.com,хорин,Mongolia,designer
